@@ -28,7 +28,7 @@ cat <<EOF2
     "version": "${VERSION}",
     "description": "Reads the health of every disk, and tests, formats and erases it",
     "homepage": "https://github.com/Stiven-Gjekaj/OnyxDiskInfo",
-    "license": "MIT",
+    "license": "GPL-3.0-or-later",
     "notes": "Onyx reads most drives only from a shell that runs as Administrator. The app asks for it when it starts.",
     "architecture": {
         "64bit": {

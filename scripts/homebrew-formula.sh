@@ -31,7 +31,7 @@ class Onyxdiskinfo < Formula
   desc "Reads the health of every disk, and tests, formats and erases it"
   homepage "https://github.com/Stiven-Gjekaj/OnyxDiskInfo"
   version "${VERSION}"
-  license "MIT"
+  license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do

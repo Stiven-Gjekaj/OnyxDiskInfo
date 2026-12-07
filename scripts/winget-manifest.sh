@@ -73,7 +73,7 @@ Publisher: Stiven Gjekaj
 PublisherUrl: https://github.com/Stiven-Gjekaj
 PackageName: OnyxDiskInfo
 PackageUrl: https://github.com/Stiven-Gjekaj/OnyxDiskInfo
-License: MIT
+License: GPL-3.0-or-later
 LicenseUrl: https://github.com/Stiven-Gjekaj/OnyxDiskInfo/blob/main/LICENSE
 ShortDescription: Reads the health of every disk, and tests, formats and erases it
 Description: OnyxDiskInfo reads the SMART and NVMe health of each drive, and measures a drive that reports nothing. It scans, benchmarks, and tests drives, and it formats and erases them. It keeps a history of each drive and gives an alert when a drive gets worse. It refuses the disk that the system starts from.
