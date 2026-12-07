@@ -12,7 +12,7 @@ If you do not agree, do not use the Software.
 
 ## 1. Licence
 
-The Software is licensed under the MIT License, in the [LICENSE](LICENSE) file.
+The Software is licensed under the GPL-3.0-or-later licence, in the [LICENSE](LICENSE) file.
 That licence is the authoritative statement of your rights to use, copy,
 modify, and distribute the Software.
 If anything here conflicts with the LICENSE file, the LICENSE file governs.
@@ -62,7 +62,7 @@ Keep a backup.
 ## 6. Contributions
 
 If you contribute to the Software, you agree that your contribution carries the
-same MIT Licence as the rest of the project.
+same GPL-3.0-or-later licence as the rest of the project.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to take part.
 
 ## 7. Third-party components

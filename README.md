@@ -13,7 +13,7 @@ _One tool, the same on Windows, on macOS, and on Linux._
 ![Windows](https://img.shields.io/badge/windows-3f3f46?style=for-the-badge&logo=windows&logoColor=f4f4f5)
 ![macOS](https://img.shields.io/badge/macos-71717a?style=for-the-badge&logo=apple&logoColor=f4f4f5)
 ![Linux](https://img.shields.io/badge/linux-a1a1aa?style=for-the-badge&logo=linux&logoColor=09090b)
-[![MIT licence](https://img.shields.io/badge/mit_licence-e4e4e7?style=for-the-badge&logoColor=09090b)](LICENSE)
+[![GPL-3.0 licence](https://img.shields.io/badge/gpl--3.0_licence-e4e4e7?style=for-the-badge&logoColor=09090b)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/OnyxDiskInfo/ci.yml?branch=main&style=for-the-badge&label=ci&labelColor=f4f4f5&color=f4f4f5)](https://github.com/Stiven-Gjekaj/OnyxDiskInfo/actions/workflows/ci.yml)
 
 <p align="center">
@@ -212,4 +212,4 @@ If you find OnyxDiskInfo useful, you can support its development here.
 
 ## License
 
-MIT. See [LICENSE](LICENSE) and [TERMS.md](TERMS.md).
+GPL-3.0-or-later. Each copy and fork must keep this licence and publish its source. See [LICENSE](LICENSE) and [TERMS.md](TERMS.md).
